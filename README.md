@@ -7,7 +7,7 @@ I like building things, running them myself, and putting them out in the open.
 
 ## What I'm Into
 
-- **AI** — VLM, LLM, LLM-powered tooling, and AI-driven workflows
+- **AI** — VLM, TTS, LLM-powered tooling, and AI-driven workflows
 - **Infrastructure & Self-hosting** — Docker, Cloudflare Tunnel, and turning a home server into my own cloud
 
 ## Tech I Work With
