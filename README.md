@@ -1,6 +1,6 @@
 # Hi, I'm Moonsu 👋
 
-A university student hooked on **AI, infrastructure**.
+A undergraduate student hooked on **AI, infrastructure**.
 I like building things, running them myself, and putting them out in the open.
 
 ---
